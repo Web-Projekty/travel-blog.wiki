@@ -6,3 +6,4 @@
 * [searchClasses](https://github.com/Web-Projekty/travel-blog/wiki/searchClasses)
 * [userAuthClasses](https://github.com/Web-Projekty/travel-blog/wiki/userAuthClasses)
 * [userSessionClasses](https://github.com/Web-Projekty/travel-blog/wiki/userSessionClasses)
+* [config](https://github.com/Web-Projekty/travel-blog/wiki/config)
