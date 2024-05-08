@@ -11,7 +11,7 @@
   * styles - css styly
 * _temp_ - soubory vytvořené lokálně pro latte
 * templates - šablony pro stránky ve formátu latte (blokováno z veřejné ip)
-* tests - testy pomocí latte tester (blokováno z veřejné ip)
+* tests - testy pomocí latte tester, všechny testy se musí spouštět v tomto adresáři (blokováno z veřejné ip)
 * _vendor_ - soubory vytvořené lokálně po `composer install`
 
 composer.json
