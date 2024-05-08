@@ -1,4 +1,3 @@
-# File structure:
 * account - .php soubory v souvislosti k přihlašování
 * blog - .php soubory pro zobrazení obsahu stránky
 * config - všechny globální config soubory
