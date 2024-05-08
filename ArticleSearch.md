@@ -20,4 +20,4 @@
 -   uses
     -   [Database](https://github.com/Web-Projekty/travel-blog/wiki/Database)
 -   ## returns
--   array of arrays [['title','date','destination','id']]
+-   array of arrays \[\['title','date','destination','id'\]\]
