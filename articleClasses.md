@@ -40,4 +40,4 @@
     * 3 - Users
   * uses
     * [databaseClasses](https://github.com/Web-Projekty/travel-blog/wiki/databaseClasses)
-  * returns in array - všechny id v databázi
+  * returns int array - všechny id v databázi
