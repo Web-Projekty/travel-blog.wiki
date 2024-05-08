@@ -19,6 +19,35 @@
     -   string $search - vyhledávaný klíč
 -   uses
     -   [Database](https://github.com/Web-Projekty/travel-blog/wiki/Database)
--   ## returns
--   array of arrays \[ \['title','date','destination','id'\] \] | pokud nenajde žádné výsledky \[ \[null,
-    null, null, null\] \]
+-   returns
+    -   array of arrays \[ \[
+        -   string title,
+        -   string date,
+        -   string destination,
+        -   string id,
+        -   string author,
+        -   string img(relativní cesta k obrázku)\] \]
+    -   pokud nenajde žádné výsledky \[ \[null, null, null, null\] \]
+
+### `typeInput()`
+
+-   returns the type from $\_GET
+
+### `filterInput()`
+
+-   returns the filter from $\_GET
+
+### `searchInput() `
+
+-   returns the search from $\_GET
+
+### `getPages()`
+
+-   uses
+    -   private int $counter - počet článků načtených z databáze
+        -   potřeba nejprve spustit `getArticleList()`
+-   returns
+    -   array of array \[ \[
+        -   int iterator - number of the page
+        -   string url - link of the corresponding page number \] \]
+    -   pokud nenajde žádné výsledky \[ \[null, null\] \]
