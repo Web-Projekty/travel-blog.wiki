@@ -7,6 +7,7 @@
 -   int $articlePerPage - počet článků na stránku
 -   int $pagesPerList - počet stránek na seznam odkazů (nepočítaje aktuální)
 -   boolean foundResults - status vyhledávání
+- int counter - počet článků načtených z databáze
 
 ## Metody
 
@@ -44,7 +45,7 @@
 ### `getPages()`
 
 -   uses
-    -   private int $counter - počet článků načtených z databáze
+    -   public int $counter - počet článků načtených z databáze
         -   potřeba nejprve spustit `getArticleList()`
 -   returns
     -   array of array \[ \[
