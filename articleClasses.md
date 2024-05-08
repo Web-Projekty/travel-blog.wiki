@@ -17,3 +17,6 @@
     * string ['author'] - název autora
     * string ['destination'] - název destinace
     * string ['date'] - datum vydání
+* ```python
+countRows()
+```
