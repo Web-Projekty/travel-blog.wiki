@@ -1,9 +1,9 @@
 ### Main info:
 * [File structure](https://github.com/Web-Projekty/travel-blog/wiki/File-structure)
 ### Dokumentace php tříd:
-* [Articles](https://github.com/Web-Projekty/travel-blog/wiki/articleClasses)
-* [Database](https://github.com/Web-Projekty/travel-blog/wiki/databaseClasses)
-* [ArticleSearch](https://github.com/Web-Projekty/travel-blog/wiki/searchClasses)
-* [Auth](https://github.com/Web-Projekty/travel-blog/wiki/userAuthClasses)
-* [Session](https://github.com/Web-Projekty/travel-blog/wiki/userSessionClasses)
-* [Config](https://github.com/Web-Projekty/travel-blog/wiki/config)
+* [Articles](https://github.com/Web-Projekty/travel-blog/wiki/Articles)
+* [Database](https://github.com/Web-Projekty/travel-blog/wiki/Database)
+* [ArticleSearch](https://github.com/Web-Projekty/travel-blog/wiki/ArticleSearch)
+* [Auth](https://github.com/Web-Projekty/travel-blog/wiki/Auth)
+* [Session](https://github.com/Web-Projekty/travel-blog/wiki/Session)
+* [Config](https://github.com/Web-Projekty/travel-blog/wiki/Config)

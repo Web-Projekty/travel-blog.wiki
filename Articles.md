@@ -1,5 +1,5 @@
 ## Importované třídy
-* [databaseClasses](https://github.com/Web-Projekty/travel-blog/wiki/databaseClasses)
+* [Database](https://github.com/Web-Projekty/travel-blog/wiki/databaseClasses)
 ## Veřejné proměnné
 ## Metody
 ### `getTittleArray()`
@@ -23,7 +23,7 @@
     * 2 - Destinations
     * 3 - Users
   * uses
-    * [databaseClasses](https://github.com/Web-Projekty/travel-blog/wiki/databaseClasses)
+    * [Database](https://github.com/Web-Projekty/travel-blog/wiki/Database)
   * returns boolean error | int počet řádků
 ### `getLastId()`
   * requires int $database - číslo vybrané tabulky v databázi
@@ -31,7 +31,7 @@
     * 2 - Destinations
     * 3 - Users
   * uses
-    * [databaseClasses](https://github.com/Web-Projekty/travel-blog/wiki/databaseClasses)
+    * [Database](https://github.com/Web-Projekty/travel-blog/wiki/Database)
   * returns int poslední id v databázi
 ### `getIdArray()`
   * requires int $database - číslo vybrané tabulky v databázi
@@ -39,5 +39,5 @@
     * 2 - Destinations
     * 3 - Users
   * uses
-    * [databaseClasses](https://github.com/Web-Projekty/travel-blog/wiki/databaseClasses)
+    * [Database](https://github.com/Web-Projekty/travel-blog/wiki/Database)
   * returns int array - všechny id v databázi
