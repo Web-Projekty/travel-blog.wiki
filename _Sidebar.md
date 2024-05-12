@@ -7,3 +7,4 @@
 * [Auth](https://github.com/Web-Projekty/travel-blog/wiki/Auth)
 * [Session](https://github.com/Web-Projekty/travel-blog/wiki/Session)
 * [Config](https://github.com/Web-Projekty/travel-blog/wiki/Config)
+* [File](https://github.com/Web-Projekty/travel-blog/wiki/File)
